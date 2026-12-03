@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sweeper Keeper: sweep leaves, bloom peonies, refresh the koi pool</title>
+  <meta name="description" content="A calm courtyard-gardening game. Sweep the leaves, water the peony beds into bloom and refresh the koi pool. Play free in your browser on OpenGame. An OpenGame Game Jam #1 entry by @chongdashu." />
+  <link rel="canonical" href="https://chongdashu.github.io/sweeper-keeper/" />
+  <meta name="theme-color" content="#1c1a17" />
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sweeper Keeper" />
+  <meta property="og:url" content="https://chongdashu.github.io/sweeper-keeper/" />
+  <meta property="og:title" content="Sweeper Keeper" />
+  <meta property="og:description" content="Sweep leaves, bloom peonies and refresh the koi pool. Play free in your browser on OpenGame." />
+  <meta property="og:image" content="https://chongdashu.github.io/sweeper-keeper/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Sweeper Keeper title over a golden courtyard with a wooden bridge across a koi canal." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sweeper Keeper" />
+  <meta name="twitter:description" content="Sweep leaves, bloom peonies and refresh the koi pool. Play free in your browser." />
+  <meta name="twitter:image" content="https://chongdashu.github.io/sweeper-keeper/og.jpg" />
+  <meta name="twitter:creator" content="@chongdashu" />
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "VideoGame", "name": "Sweeper Keeper", "url": "https://chongdashu.github.io/sweeper-keeper/",
+    "image": "https://chongdashu.github.io/sweeper-keeper/og.jpg", "description": "A calm courtyard-gardening game: sweep the leaves, water the peony beds into bloom and refresh the koi pool.",
+    "author": { "@type": "Person", "alternateName": "@chongdashu", "url": "https://x.com/chongdashu" },
+    "gamePlatform": "Web browser", "applicationCategory": "Game", "genre": "Simulation",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://opengame.io/g/uzjsyevp6q" } }
+  </script>
+  <link rel="preload" as="image" href="media/logo.webp" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top"><img src="favicon.png" alt="" width="30" height="30" /> Sweeper Keeper</a>
+    <nav aria-label="Sections">
+      <a href="#game">The game</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#courtyards">Courtyards</a>
+      <a href="https://chongdashu.github.io/sweeper-keeper-devlog/">Dev log</a>
+      <a class="btn btn-play btn-sm" href="https://opengame.io/g/uzjsyevp6q">Play free</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-label="Sweeper Keeper">
+      <img class="poster" src="media/hero.jpg" alt="" />
+      <video id="hero-reel" muted loop playsinline preload="auto" poster="media/hero.jpg" aria-hidden="true" data-loop>
+        <source src="media/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-card">
+        <span class="pill">An OpenGame Game Jam #1 entry</span>
+        <img class="logo" src="media/logo.webp" alt="Sweeper Keeper" width="1125" height="280" />
+        <h1>Sweep leaves, bloom peonies &amp; refresh the koi pool.</h1>
+        <div class="rule" aria-hidden="true">&#9670;</div>
+        <p class="lede">You're the new apprentice at Sunlit Estate. Learn the broom and the watering can from the Head Gardener, then take jobs in courtyards across the valley. Nothing to fail, no rush.</p>
+        <div class="ctas">
+          <a class="btn btn-play btn-lg" href="https://opengame.io/g/uzjsyevp6q">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5v13l11-6.5z" fill="currentColor" /></svg>
+            <span>Play free in your browser<small>On OpenGame · no download</small></span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#trailer">Watch the trailer</a>
+        </div>
+        <p class="byline">A game by <a href="https://x.com/chongdashu">𝕏 @chongdashu</a></p>
+        <p class="fineprint">Made for desktop browsers. Keyboard or gamepad.</p>
+      </div>
+    </section>
+
+    <section id="trailer" aria-labelledby="trailer-h">
+      <div class="wrap">
+        <span class="kicker">The trailer</span>
+        <div class="section-head"><h2 id="trailer-h">Under a minute in the courtyards.</h2></div>
+        <div class="trailer frame">
+          <video controls playsinline preload="none" poster="media/trailer.jpg" aria-label="Sweeper Keeper gameplay trailer">
+            <source src="media/trailer.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+    <section class="alt" id="game" aria-labelledby="game-h">
+      <div class="wrap">
+        <span class="kicker">How a courtyard goes</span>
+        <div class="section-head"><h2 id="game-h">A broom, a copper can and a koi pool.</h2>
+          <p>Each courtyard takes a few calm minutes. Swap tools whenever you like.</p></div>
+        <div class="rows">
+          <div class="row reveal">
+            <div class="frame"><video muted loop playsinline preload="none" poster="media/loop-sweep.jpg" data-loop aria-label="The gardener sweeping ginkgo leaves off the flagstones"><source src="media/loop-sweep.mp4" type="video/mp4" /></video></div>
+            <div><span class="tag">The broom</span><h3>Sweep the <em>leaves.</em></h3>
+              <p>Golden ginkgo leaves drift across the flagstones. A push of the broom sends them swirling off the path.</p></div>
+          </div>
+          <div class="row reveal">
+            <div class="frame"><video muted loop playsinline preload="none" poster="media/loop-bloom.jpg" data-loop aria-label="The gardener watering a planter until the peonies bloom"><source src="media/loop-bloom.mp4" type="video/mp4" /></video></div>
+            <div><span class="tag">The watering can</span><h3>Water every <em>bed.</em></h3>
+              <p>Hold to pour over a bare planter and watch the peonies open. When the can runs dry, top it up at the pool.</p></div>
+          </div>
+          <div class="row reveal">
+            <div class="frame"><video muted loop playsinline preload="none" poster="media/loop-moonlit.jpg" data-loop aria-label="Sweeping beside the koi pool at night"><source src="media/loop-moonlit.mp4" type="video/mp4" /></video></div>
+            <div><span class="tag">The koi pool</span><h3>Refresh the <em>pool.</em></h3>
+              <p>Once every bed is in bloom, water the koi pool to finish the courtyard. Some jobs carry on after dark, under the moon and the fireflies.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apprentice" aria-labelledby="apprentice-h">
+      <div class="wrap">
+        <span class="kicker">Your apprenticeship</span>
+        <div class="section-head"><h2 id="apprentice-h">Start at Sunlit Estate. End up all over the valley.</h2></div>
+        <div class="cards">
+          <article class="card reveal"><img src="media/shot-head-gardener.webp" alt="The Head Gardener welcoming the new apprentice to Sunlit Estate" loading="lazy" width="1280" height="720" />
+            <div><span class="where">In the browser version</span><h3>Learn from the Head Gardener</h3>
+              <p>Three short lessons teach the broom, the watering can and the pool, one tool at a time.</p></div></article>
+          <article class="card reveal"><img src="media/shot-menu.webp" alt="The Sweeper Keeper main menu, with Play Lesson 1 and the Valley Map" loading="lazy" width="1280" height="720" />
+            <div><span class="where">The main menu</span><h3>Take jobs across the valley</h3>
+              <p>Finish the lessons and the Valley Map opens: clients in neighbouring towns, each with a courtyard of their own, and daily jobs.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="courtyards" aria-labelledby="courtyards-h">
+      <div class="wrap">
+        <span class="kicker">Screenshots</span>
+        <div class="section-head"><h2 id="courtyards-h">Courtyards in every light.</h2>
+          <p>Golden afternoons, canal bridges, shady pergolas and a moonlit garden.</p></div>
+        <div class="stills" id="stills">
+          <button type="button" data-full="media/shot-aerial.webp"><img src="media/shot-aerial.webp" alt="An estate of courtyards under golden ginkgo trees, seen from above" loading="lazy" /></button>
+          <button type="button" data-full="media/shot-canal.webp"><img src="media/shot-canal.webp" alt="A wooden bridge over a koi canal on a sunny afternoon" loading="lazy" /></button>
+          <button type="button" data-full="media/shot-colonnade.webp"><img src="media/shot-colonnade.webp" alt="A pergola walk under red and gold leaves" loading="lazy" /></button>
+          <button type="button" data-full="media/shot-twin-courts.webp"><img src="media/shot-twin-courts.webp" alt="The gardener tending blooming peonies beside a stone arcade" loading="lazy" /></button>
+          <button type="button" data-full="media/shot-moonlit.webp"><img src="media/shot-moonlit.webp" alt="The gardener watering peonies by the koi pool at night" loading="lazy" /></button>
+          <button type="button" data-full="media/shot-web-play.webp"><img src="media/shot-web-play.webp" alt="The apprentice talking with the Head Gardener in the browser version" loading="lazy" /></button>
+        </div>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-label="Screenshot"><img alt="" /><p></p><button type="button" data-close>Close</button></dialog>
+    </section>
+
+    <section id="making-of" aria-labelledby="making-h">
+      <div class="wrap making">
+        <div class="reveal"><span class="kicker" style="text-align:left">Behind the scenes</span>
+          <h2 id="making-h">Made in Unreal Engine 5.9 by prompting AI agents.</h2>
+          <p>Every step, from the first idea to the browser build, is written up in the dev log, prompts and all.</p>
+          <a class="btn btn-ghost" href="https://chongdashu.github.io/sweeper-keeper-devlog/">Read the dev log &rarr;</a></div>
+        <div class="made-with reveal"><h3>Made with</h3>
+          <ul class="chips"><li>Unreal Engine 5.9</li><li>Claude Code</li><li>Antigravity</li><li>Gemini</li><li>GPT</li><li>fal</li><li>Tripo</li><li>ElevenLabs</li></ul></div>
+      </div>
+    </section>
+
+    <section class="final" aria-labelledby="final-h">
+      <img class="bg" src="media/shot-moonlit-garden.webp" alt="" loading="lazy" />
+      <div class="wrap"><h2 id="final-h">The courtyard's waiting.</h2>
+        <p>Free, in your browser, with nothing to install.</p>
+        <a class="btn btn-play btn-lg" href="https://opengame.io/g/uzjsyevp6q"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5v13l11-6.5z" fill="currentColor" /></svg><span>Play free on OpenGame<small>Desktop browser</small></span></a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div class="foot-brand"><img src="apple-touch-icon.png" alt="" width="46" height="46" />
+          <div><b>Sweeper Keeper</b>A game by <a href="https://x.com/chongdashu">𝕏 @chongdashu</a><br />An OpenGame Game Jam #1 entry</div></div>
+        <nav aria-label="Links"><a href="https://opengame.io/g/uzjsyevp6q">Play on OpenGame</a><a href="#trailer">Trailer</a><a href="https://chongdashu.github.io/sweeper-keeper-devlog/">Dev log</a><a href="https://opengame.io/jam">The jam</a><a href="https://x.com/chongdashu">X</a></nav>
+      </div>
+      <p class="legal">© 2026 @chongdashu. Made with Unreal Engine 5.9. The Philosopher font is under the <a href="media/fonts/OFL-Philosopher.txt">SIL Open Font License</a>.</p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+</body>
+</html>
